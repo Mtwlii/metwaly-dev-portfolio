@@ -125,6 +125,8 @@ function apply(){
   const fix=s=>ar?iso(s):s;
   $('#tabs').innerHTML=t.tabs.map(([f,id],i)=>`<a href="#${id}" data-sec="${id}" class="${i===0?'a':''}">${f}</a>`).join('');
   $$('.me').forEach(e=>e.textContent=ME);
+  $$('.mk').forEach(e=>e.textContent=ar?'م':'M');
+  { const L=ar?'م':'M'; const f=document.getElementById('fav'); if(f) f.href="data:image/svg+xml,"+encodeURIComponent(`<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='#2DD4BF'/><text x='50' y='72' font-size='60' font-weight='800' text-anchor='middle' fill='#04201C' font-family='Arial,Tahoma,sans-serif'>${L}</text></svg>`); }
   $('#langbtn').textContent=t.langBtn;
   $('#cvtop').textContent=t.cvBtn;
   $('#side').innerHTML=`<b>EXPLORER</b><br>▾ ${ME}/<br>`+
