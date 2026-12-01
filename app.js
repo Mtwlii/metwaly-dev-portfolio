@@ -118,15 +118,16 @@ if(!T[lang]) lang='en';
 const SECTIONS=['hero','skills','projects','experience','contact'];
 
 function apply(){
-  const t=T[lang], ar=lang==='ar';
+  const t=T[lang], ar=lang==='ar'; const ME=ar?'متولي':'metwaly';
   document.documentElement.lang=lang; document.documentElement.dir=ar?'rtl':'ltr';
   document.title=t.title;
   $('meta[name=description]').setAttribute('content',t.desc);
   const fix=s=>ar?iso(s):s;
   $('#tabs').innerHTML=t.tabs.map(([f,id],i)=>`<a href="#${id}" data-sec="${id}" class="${i===0?'a':''}">${f}</a>`).join('');
+  $$('.me').forEach(e=>e.textContent=ME);
   $('#langbtn').textContent=t.langBtn;
   $('#cvtop').textContent=t.cvBtn;
-  $('#side').innerHTML=`<b>EXPLORER</b><br>▾ metwaly/<br>`+
+  $('#side').innerHTML=`<b>EXPLORER</b><br>▾ ${ME}/<br>`+
     t.tabs.map(([f,id])=>`<a href="#${id}" data-sec="${id}" class="ind">${f}</a>`).join('')+
     `<a href="cv/Metwaly-Mohamed-CV-job-EN.pdf" class="ind">resume.pdf</a><a href="img/avatar.png" class="ind" target="_blank" rel="noopener">avatar.png</a>`;
   $('#heroComment').textContent=t.heroComment;
@@ -141,10 +142,10 @@ function apply(){
   $('#lead').textContent=t.lead;
   $('#cta1 .tx').textContent=t.cta1; $('#cta2').textContent=t.cta2;
   ['t1','t2','t3'].forEach((id,i)=>{ $('#'+id).innerHTML=fix(t.tips[i]).replace(/^●/,'<span class=dot>●</span>'); });
-  $('#sk-h').innerHTML=`<span class=fh-ic>🗎</span><h2>metwaly / <b>${t.skH}</b> <span class=crumb>— ${fix(t.skNote)}</span></h2>`;
+  $('#sk-h').innerHTML=`<span class=fh-ic>🗎</span><h2>${ME} / <b>${t.skH}</b> <span class=crumb>— ${fix(t.skNote)}</span></h2>`;
   $('#skgrid').innerHTML=SKILLS.map(g=>`<div class="sk rv"><h3>${ar?fix(g.g.ar):g.g.en}</h3><div class=chips>${g.items.map(([n,l])=>`<span class="chip ${l}" dir=ltr>${n}</span>`).join('')}</div></div>`).join('');
   $('#legend').innerHTML=`<span><i style="background:var(--teal)"></i>${t.lvD}</span><span><i style="background:var(--amber)"></i>${t.lvN}</span><span><i style="border:1px solid var(--line2)"></i>${t.lvW}</span>`;
-  $('#prj-h').innerHTML=`<span class=fh-ic>🗎</span><h2>metwaly / <b>${t.prjH}</b> <span class=crumb>— ${fix(t.prjNote)}</span></h2>`;
+  $('#prj-h').innerHTML=`<span class=fh-ic>🗎</span><h2>${ME} / <b>${t.prjH}</b> <span class=crumb>— ${fix(t.prjNote)}</span></h2>`;
   $('#prjs').innerHTML=PROJECTS.map(p=>{
     const c=p[lang];
     const img=p.img?`<div class=prj-img><img src="${p.img}" alt="${c.name}" loading=lazy></div>`
@@ -156,12 +157,12 @@ function apply(){
       <div class=chips>${p.stack.map(s=>`<span class=chip dir=ltr>${s}</span>`).join('')}</div>
       <div class=prj-links dir=ltr>${links}</div></div>${img}</div></article>`;
   }).join('');
-  $('#exp-h').innerHTML=`<span class=fh-ic>🗎</span><h2>metwaly / <b>${t.expH}</b> <span class=crumb>— ${fix(t.expNote)}</span></h2>`;
+  $('#exp-h').innerHTML=`<span class=fh-ic>🗎</span><h2>${ME} / <b>${t.expH}</b> <span class=crumb>— ${fix(t.expNote)}</span></h2>`;
   renderTerm('#term1',t.term1);
   renderTerm('#term2',t.term2);
-  $('#ai-h').innerHTML=`<span class=fh-ic>🗎</span><h2>metwaly / <b>${t.aiH}</b></h2>`;
+  $('#ai-h').innerHTML=`<span class=fh-ic>🗎</span><h2>${ME} / <b>${t.aiH}</b></h2>`;
   $('#aiBody').innerHTML=`<span class=cm>/**</span><br>${fix(t.aiBody)}<ul>${t.aiPoints.map(p=>`<li>${fix(p)}</li>`).join('')}</ul><span class=cm>*/</span>`;
-  $('#c-h2').innerHTML=`<span class=fh-ic>🗎</span><h2>metwaly / <b>${t.cH}</b> <span class=crumb>— ${fix(t.cNote)}</span></h2>`;
+  $('#c-h2').innerHTML=`<span class=fh-ic>🗎</span><h2>${ME} / <b>${t.cH}</b> <span class=crumb>— ${fix(t.cNote)}</span></h2>`;
   $('#cjson').innerHTML=[
     `{`,
     `  <span class=b>"email"</span>: <a href="mailto:metwlii.dev@gmail.com">"metwlii.dev@gmail.com"</a>,`,
