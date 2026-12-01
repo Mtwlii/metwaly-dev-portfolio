@@ -1,8 +1,8 @@
-# Metwaly Mohamed — Developer portfolio (Dev Environment)
+# Metwaly Mohamed | Developer portfolio
 
-English-first portfolio for **Metwaly Mohamed**, a full-stack developer (React, Next.js, Node.js, PostgreSQL, GraphQL) open to full-time roles, remote or on-site. The page looks like a code editor: tabs, an explorer, a status bar, and sections written as files.
+My portfolio for job applications. I am a full-stack developer (React, Next.js, Node.js, PostgreSQL, GraphQL) and I am looking for a full-time role, remote or on-site. The page is styled like a code editor, with tabs, a file explorer, a status bar and sections that look like files.
 
-Staging preview: https://metwaly-dev.vercel.app (kept out of search engines on purpose while it is staging)
+Live preview: https://metwaly-dev.vercel.app (hidden from search engines for now)
 
 ![Desktop](docs/desktop.png)
 
@@ -10,9 +10,9 @@ Staging preview: https://metwaly-dev.vercel.app (kept out of search engines on p
 
 ## What it is
 - One-page site styled as an editor: `hero.tsx`, `skills.json`, `projects.ts`, `experience.md`, `contact.json`.
-- Skills are shown by honesty level: used daily, currently using, working knowledge. No fake percentage bars.
+- Skills are grouped by how well I know them: use daily, using now, working knowledge. No percentage bars.
 - Five projects with problem, what I built, result, and live or code links: FreshCart, SocialHub, EVO Café menu, Dr. Mostafa Matter Pharmacy, NGL API.
-- A short, honest section on how I use AI coding tools and review every line that ships.
+- A short section on how I use AI coding tools and review the code before it ships.
 - English by default, Arabic (RTL) with one tap. `?lang=ar` forces Arabic.
 - Downloadable CVs in English and Arabic (`cv/`).
 - Responsive: the explorer sidebar hides on small screens and the tab strip scrolls.
@@ -45,10 +45,10 @@ docs/          README screenshots
 ```
 
 ## Editing content
-All text lives in `app.js`, in one English block and one Arabic block. To link the two sites together, set `SITE.freelanceSiteUrl` at the top of `app.js` to the freelance portfolio URL and a cross-link appears in the contact section.
+All text lives in `app.js`, in one English block and one Arabic block. The link to my freelance site is turned off. Setting `SITE.freelanceSiteUrl` at the top of `app.js` would turn it on.
 
 ## Privacy
-Only a transparent cutout avatar is used. No tracking, no cookies, no analytics, no secrets in this repo. The contact details in the page and in the CVs are the ones Metwaly publishes for work.
+Only a transparent cutout avatar is used. No tracking, no cookies, no analytics, no secrets in this repo. The contact details on the page and in the CVs are the ones I use for work.
 
 ## License
-All rights reserved. The code is public so you can read it and learn from it. Please do not republish the design, text, photos or CVs as your own. For any other use, contact metwlii.dev@gmail.com.
+All rights reserved. The code is public so you can read it and learn from it. Please do not republish the design, text, photos or CVs as your own. For anything else, write to metwlii.dev@gmail.com.
