@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Metwaly Mohamed — Full-Stack Developer</title>
+<meta name="description" content="Full-stack developer with more than 2 years of experience. React, Next.js, Node.js, PostgreSQL, GraphQL. CV and projects.">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230B0F14'/><text x='50' y='70' font-size='52' text-anchor='middle' fill='%232DD4BF'>&gt;_</text></svg>">
+</head>
+<body>
+
+<div class="titlebar">
+  <span class="tl" style="background:#ff5f56"></span>
+  <span class="tl" style="background:#ffbd2e"></span>
+  <span class="tl" style="background:#27c93f"></span>
+  <nav class="tabs mono" id="tabs" aria-label="Sections"></nav>
+  <div class="tb-right">
+    <button class="tb-btn" id="langbtn" type="button">عربي</button>
+    <a class="tb-btn primary" id="cvtop" href="cv/Metwaly-Mohamed-CV-job-EN.pdf">Download CV</a>
+  </div>
+</div>
+
+<div class="editor">
+  <aside class="side" id="side" aria-label="Explorer"></aside>
+  <main>
+    <section class="hero" id="hero" style="border-top:0">
+      <div>
+        <div class="code" id="heroCode">
+          <div><span class="ln">1</span><span class="c" id="heroComment"></span></div>
+        </div>
+        <div class="code" id="meBlock" dir="ltr"></div>
+        <h1 id="h1"></h1>
+        <p class="lead" id="lead"></p>
+        <div class="btns">
+          <a class="pbtn" id="cta1" href="cv/Metwaly-Mohamed-CV-job-EN.pdf">↓ <span class="tx"></span></a>
+          <a class="gbtn" id="cta2" href="#projects"></a>
+        </div>
+      </div>
+      <div class="avcol">
+        <img src="img/avatar.png" alt="Metwaly Mohamed" width="420" height="560">
+        <div class="tip t1 mono" id="t1" dir="ltr"></div>
+        <div class="tip t2 mono" id="t2" dir="ltr"></div>
+        <div class="tip t3 mono" id="t3" dir="ltr"></div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="file-h" id="sk-h"></div>
+      <div class="skgrid" id="skgrid"></div>
+      <div class="legend" id="legend"></div>
+    </section>
+
+    <section id="projects">
+      <div class="file-h" id="prj-h"></div>
+      <div id="prjs"></div>
+    </section>
+
+    <section id="experience">
+      <div class="file-h" id="exp-h"></div>
+      <div class="term rv">
+        <div class="term-bar" dir="ltr"><span class="tl" style="background:#ff5f56;width:10px;height:10px"></span><span class="tl" style="background:#ffbd2e;width:10px;height:10px"></span><span class="tl" style="background:#27c93f;width:10px;height:10px"></span>&nbsp;zsh — metwaly</div>
+        <div class="term-body" id="term1" dir="ltr"></div>
+      </div>
+      <div class="term rv">
+        <div class="term-bar" dir="ltr"><span class="tl" style="background:#ff5f56;width:10px;height:10px"></span><span class="tl" style="background:#ffbd2e;width:10px;height:10px"></span><span class="tl" style="background:#27c93f;width:10px;height:10px"></span>&nbsp;zsh — metwaly</div>
+        <div class="term-body" id="term2" dir="ltr"></div>
+      </div>
+    </section>
+
+    <section id="ai">
+      <div class="file-h" id="ai-h"></div>
+      <div class="comment rv" id="aiBody"></div>
+    </section>
+
+    <section id="contact">
+      <div class="file-h" id="c-h2"></div>
+      <div class="cgrid">
+        <div class="cjson rv" dir="ltr" id="cjson"></div>
+        <div class="cside rv">
+          <h3 id="cside-h"></h3>
+          <p id="cside-p"></p>
+          <div class="btns" id="cvbtns"></div>
+          <div class="cross" id="cross" style="display:none"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+</div>
+
+<div class="statusbar" id="statusbar"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
