@@ -59,7 +59,7 @@ h1 span{color:var(--teal)}
 .avcol{position:relative;background:radial-gradient(circle at 50% 72%,#123a3a,transparent 68%)}
 .avcol img{position:absolute;bottom:0;left:50%;transform:translateX(-50%);height:560px;width:auto}
 .tip{position:absolute;background:var(--panel);border:1px solid var(--line2);border-radius:8px;padding:8px 13px;font-family:'JetBrains Mono';font-size:11.5px;color:var(--dim);box-shadow:0 6px 20px rgba(0,0,0,.35);will-change:transform}
-.t1{top:11%;inset-inline-start:2%}.t2{top:36%;inset-inline-end:1%}.t3{bottom:24%;inset-inline-start:4%}
+.t1{bottom:40%;inset-inline-start:2%}.t2{bottom:23%;inset-inline-end:1%}.t3{bottom:6%;inset-inline-start:3%}
 .tip .dot{color:var(--green)}
 
 /* sections */
@@ -144,7 +144,6 @@ section{padding:64px 48px;border-top:1px solid var(--line)}
   .hero{grid-template-columns:1fr;min-height:0}
   .avcol{min-height:560px;margin-top:20px}
   .avcol img{height:440px}
-  .t1{top:2%}.t2{top:50%}.t3{bottom:10%}
   .prj-body{grid-template-columns:1fr}
   .prj-img{border-inline-start:0;border-top:1px solid var(--line)}
   .skgrid{grid-template-columns:1fr}
